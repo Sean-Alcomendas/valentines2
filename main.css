@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #140321;
+}
+
+p {
+    font-size: 12px;
+    line-height: 20px;
+    text-align: justify;
+    -webkit-background-size: cover;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background: url(kks.jpg) no-repeat center;
+    background-attachment: fixed;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: rgb(225, 225, 255, 0);
+}
+
+.heart {
+  position: absolute;
+  bottom: -20px;
+  animation: floatUp linear forwards;
+  pointer-events: none;
+  filter: blur(0.3px);
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-120vh) scale(1.8);
+    opacity: 0;
+  }
+}
+
+.centerBox {
+  position: fixed;
+  top: 90%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Big Button */
+#startBtn {
+  padding: 22px 60px;
+  font-size: 22px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff4d6d, #ff758f);
+  color: white;
+  box-shadow: 0 15px 40px rgba(255,77,109,0.5);
+  transition: all 0.25s ease;
+}
+
+#startBtn:hover {
+  transform: scale(1.05);
+}
+
+#startBtn:active {
+  transform: scale(0.95);
+}
